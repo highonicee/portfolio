@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 30 40% 97%;
+    --foreground: 25 30% 20%;
+
+    --card: 30 50% 98%;
+    --card-foreground: 25 30% 20%;
+
+    --popover: 30 50% 98%;
+    --popover-foreground: 25 30% 20%;
+
+    --primary: 15 75% 65%;
+    --primary-foreground: 30 50% 98%;
+
+    --secondary: 30 35% 88%;
+    --secondary-foreground: 25 30% 20%;
+
+    --muted: 30 30% 92%;
+    --muted-foreground: 25 15% 45%;
+
+    --accent: 25 60% 50%;
+    --accent-foreground: 30 50% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 30 50% 98%;
+
+    --border: 30 25% 88%;
+    --input: 30 25% 88%;
+    --ring: 15 75% 65%;
+
+    --radius: 1rem;
+    
+    /* Bakery theme colors */
+    --bakery-peach: 15 75% 65%;
+    --bakery-cream: 30 40% 95%;
+    --bakery-brown: 25 40% 35%;
+    --bakery-cinnamon: 25 60% 50%;
+    --bakery-warm: 30 50% 90%;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 25 20% 12%;
+    --foreground: 30 40% 95%;
+
+    --card: 25 20% 15%;
+    --card-foreground: 30 40% 95%;
+
+    --popover: 25 20% 15%;
+    --popover-foreground: 30 40% 95%;
+
+    --primary: 15 75% 65%;
+    --primary-foreground: 25 20% 12%;
+
+    --secondary: 25 25% 25%;
+    --secondary-foreground: 30 40% 95%;
+
+    --muted: 25 25% 25%;
+    --muted-foreground: 30 15% 65%;
+
+    --accent: 25 60% 50%;
+    --accent-foreground: 30 40% 95%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 30 40% 95%;
+
+    --border: 25 25% 25%;
+    --input: 25 25% 25%;
+    --ring: 15 75% 65%;
+    
+    --bakery-peach: 15 75% 65%;
+    --bakery-cream: 30 20% 20%;
+    --bakery-brown: 25 30% 60%;
+    --bakery-cinnamon: 25 60% 50%;
+    --bakery-warm: 30 25% 18%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
